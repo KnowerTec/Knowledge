@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Knowledge: un portal para acceder a plataformas educativas, cursos y herramientas digitales.">
+        <meta name="theme-color" content="#101827">
+        <link rel="stylesheet" href="CSS/Knowledge.css">
+        <link rel="shorcut icon" href="IMG/Knowledge.png">
+        <script src="https://kit.fontawesome.com/f61fd6f73a.js" crossorigin="anonymous"></script>
+        <title>Knowledge | El conocimiento al alcance de todos</title>
+        <!--Menú-->
+        <header class="site-header">
+        <button class="menu-toggle" id="menuToggle" type="button"
+                aria-expanded="false" aria-controls="mainNav">
+        <span class="sr-only">Abrir menú</span>
+        <span></span><span></span><span></span>
+        </button>
+
+        <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#intro">Guía</a>
+        <a href="#plataformas">Plataformas</a>
+        <a href="#acerca">Acerca de</a>
+        <a class="nav-contact" href="#contacto">Contacto</a>
+        </nav>
+
+        <div Date>
+            <legend id="fecha"></legend>
+            <h2 id="reloj"></h2>
+        </div>
+    </header>
+    </head>
+    <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    
+
+    <main id="contenido">
+        <section class="hero" id="inicio">
+        <div class="hero-content">
+            <p class="eyebrow">APRENDE · EXPLORA · PRACTICA</p>
+            <h1>Todo tu mundo digital,<br><span>en un solo lugar.</span></h1>
+            <p class="hero-copy">
+            Accede a plataformas educativas, cursos, recursos tecnológicos y herramientas
+            digitales desde un único portal.
+            </p>
+            <a class="primary-button" href="#plataformas">Explorar plataformas <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="hero-core">K<span>.</span></div>
+            <div class="float-card float-card-one">⌘ <small>TECNOLOGÍA</small></div>
+            <div class="float-card float-card-two">▤ <small>APRENDIZAJE</small></div>
+            <div class="float-card float-card-three">⌁ <small>RECURSOS</small></div>
+        </div>
+        </section>
+
+        <!--Video introductorio-->
+        <a id="intro" class="boton-guia" href="https://youtu.be/2n8Pdy2D5AE" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-youtube"> Ver guía introductoria</i>
+            
+        </a>
+        <section class="platform-section section-wrap" id="plataformas">
+        <div class="section-heading">
+            <div>
+            <p class="eyebrow">CENTRO DE ACCESO</p>
+            <h2>Explora nuestras plataformas</h2>
+            <p class="section-copy">Selecciona un espacio para continuar.</p>
+            </div>
+            <div class="platform-count"><strong id="platformCount">4</strong><span>plataformas</span></div>
+        </div>
+
+        <div class="toolbar">
+            <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <span class="sr-only">Buscar plataformas</span>
+            <input id="searchInput" type="search" placeholder="Buscar una plataforma..." autocomplete="off">
+            </label>
+            <div class="filters" role="group" aria-label="Filtrar plataformas">
+            <button class="filter-button is-active" type="button" data-filter="todas">Todas</button>
+            <button class="filter-button" type="button" data-filter="educacion">Educación</button>
+            <button class="filter-button" type="button" data-filter="tecnologia">Tecnología</button>
+            <button class="filter-button" type="button" data-filter="recursos">Recursos</button>
+            </div>
+        </div>
+
+        <div class="platform-grid" id="platformGrid">
+            <!-- Cambia los enlaces data-url por las direcciones reales de tus proyectos. -->
+            <article class="platform-card" data-category="tecnologia" data-search="tecnología hardware software desarrollo web Knowledge">
+            <div class="card-icon icon-blue" aria-hidden="true">K</div>
+            <span class="card-tag">Tecnología</span>
+            <h3>Plataforma tecnológica</h3>
+            <p>Cursos, tutoriales y contenidos sobre hardware, software y desarrollo web.</p>
+            <a class="card-link platform-link" href="https://knowertec.github.io/KnowerTec/" aria-label="Abrir plataforma tecnológica">Visitar plataforma
+                <span>↗</span>
+            </a>
+            </article>
+
+            <article class="platform-card" data-category="educacion" data-search="cursos formación aprendizaje youtube programación ofimática">
+            <div class="card-icon icon-purple" aria-hidden="true">C</div>
+            <span class="card-tag">Educación</span>
+            <h3>Directorio de cursos</h3>
+            <p>Encuentra cursos y listas de reproducción de distintos creadores y plataformas.</p>
+            <a class="card-link platform-link" href="https://knowertec.github.io/Courses/" aria-label="Abrir directorio de cursos">
+                Explorar cursos
+                <span>↗</span>
+            </a>
+            </article>
+
+            <article class="platform-card" data-category="recursos" data-search="descargas software programas utilidades instaladores">
+            <div class="card-icon icon-green" aria-hidden="true">⇩</div>
+            <span class="card-tag">Recursos</span>
+            <h3>Centro de descargas</h3>
+            <p>Programas desde sus fuentes oficiales.</p>
+            <a class="card-link platform-link" href="HTML/Descagas.html" aria-label="Abrir centro de descargas">Ver recursos
+                <span>↗</span>
+            </a>
+            </article>
+
+             <article class="platform-card" data-category="recursos" data-search="descargas software programas utilidades instaladores">
+            <div class="card-icon icon-green" aria-hidden="true">⚙</div>
+            <span class="card-tag">Recursos</span>
+            <h3>Herramientas</h3>
+            <p>Accesos a herramientas desde sus fuentes oficiales.</p>
+            <a class="card-link platform-link" href="HTML/Herramientas.html" aria-label="Abrir centro de herramientas">Ver recursos
+                <span>↗</span>
+            </a>
+            </article>
+            
+        <p class="empty-state" id="emptyState" hidden>No encontramos plataformas que coincidan con tu búsqueda.</p>
+        </section>
+
+        <section class="about-section" id="acerca">
+        <div class="about-inner section-wrap">
+            <div class="about-symbol" aria-hidden="true">K</div>
+            <div>
+            <p class="eyebrow">UN PORTAL, MUCHAS POSIBILIDADES</p>
+            <h2>Conecta con lo que necesitas aprender y hacer.</h2>
+            <p>
+                Knowledge reúne proyectos digitales independientes en un punto de acceso.
+                Cada plataforma conserva su propio contenido y puede actualizarse por separado.
+            </p>
+            </div>
+        </div>
+        </section>
+
+        <section class="contact-section section-wrap" id="contacto">
+        <div>
+            <p class="eyebrow">¿TIENES UNA CONSULTA?</p>
+            <h2>Conversemos:</h2>
+        </div>
+        <a class="secondary-button" href="https://mail.google.com/mail/u/0/#inbox?compose=CllgCJfqcQqcBrkZvxlzlmhXGJlvXrPTBcmgHdXhRRWHgTlXMvjpdFpLwPjMglbHcbkVzvLcHSB" target="_blank">Escribeme un correo ↗</a>
+        </section>
+    </main>
+
+    
+<!-- =====================================
+     FOOTER - KNOWLEDGE
+===================================== -->
+
+<footer class="site-footer" id="footer">
+
+    <div class="footer-container">
+
+        <!-- IDENTIDAD -->
+        <div class="footer-brand-section">
+
+            <a class="footer-brand" href="#inicio">
+                Knowledge
+            </a>
+
+            <p>
+                Un espacio para aprender, explorar y crecer.<br>
+                El conocimiento al alcance de todos.
+            </p>
+
+        </div>
+
+
+        <!-- REDES SOCIALES -->
+        <div class="footer-social-section">
+
+            <h3>Conéctate con nosotros</h3>
+
+            <div class="footer-social">
+
+                <a
+                    class="Facebook"
+                    href="https://www.facebook.com/profile.php?id=100094056937932"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook">
+
+                    <i class="fa-brands fa-facebook"></i>
+
+                </a>
+
+                <a
+                    class="YouTube"
+                    href="https://www.youtube.com/channel/UCOPbYCreaP8OEY57UmQqCrA"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="YouTube">
+
+                    <i class="fa-brands fa-youtube"></i>
+
+                </a>
+
+                <a
+                    class="WhatsApp"
+                    href="https://chat.whatsapp.com/BU6t8J5DmFjBVr86Z3oiPa"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="WhatsApp">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- DERECHOS DE AUTOR -->
+    <div class="footer-bottom">
+
+        <small>
+            © <span id="currentYear"></span> Knowledge.
+            Todos los derechos reservados.
+        </small>
+
+    </div>
+
+</footer>
+
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </body>
+    <script src="JavaScript/Knowledge.js" defer></script>
+    <script src="JavaScript/Aviso.js"></script>
+</html>

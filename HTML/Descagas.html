@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Centro de recursos de Knowledge: programas, simuladores, herramientas y tutoriales tecnológicos.">
+  <link rel="stylesheet" href="../CSS/Descargas.css">
+  <link rel="shorcut icon" href="../IMG/Knowledge.png">
+  <title>Centro de recursos | Knowledge</title>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="Volver a Knowledge">
+      <span class="brand-mark" aria-hidden="true">K</span>
+      <span>Knowledge</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#catalogo">Recursos</a>
+      <a href="#acerca">Acerca del centro</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <span class="eyebrow">EXPLORA · APRENDE · CREA</span>
+        <h1>Centro de <span>recursos</span></h1>
+        <p>Encuentra herramientas, programas, simuladores y materiales que te acompañan en tu aprendizaje tecnológico.</p>
+        <a class="primary-button" href="#catalogo">Explorar recursos <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="device">
+          <div class="device-screen">
+            <div class="screen-top"><i></i><i></i><i></i></div>
+            <div class="screen-content">
+              <span class="screen-symbol">N</span>
+              <strong>Knowledge</strong>
+              <small>Aprende algo nuevo hoy</small>
+              <div class="screen-lines"><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="device-base"></div>
+        </div>
+        <span class="floating-chip chip-code">&lt;/&gt;</span>
+        <span class="floating-chip chip-db">DB</span>
+        <span class="floating-chip chip-cpu">CPU</span>
+      </div>
+    </section>
+
+    <section class="intro" id="acerca">
+      <div>
+        <span class="eyebrow">UN ESPACIO PARA APRENDER</span>
+        <h2>La herramienta adecuada puede impulsar tu próximo proyecto.</h2>
+      </div>
+      <p>Este espacio reúne recursos útiles para estudiantes, entusiastas y personas interesadas en la tecnología. Explora cada opción y visita su fuente oficial para obtener más información.</p>
+    </section>
+
+    <section class="catalog-section" id="catalogo">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">CATÁLOGO</span>
+          <h2>Encuentra tu próximo recurso</h2>
+          <p>Busca por nombre o filtra por categoría.</p>
+        </div>
+        <span class="resource-count" id="resourceCount">4 recursos</span>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input type="search" id="searchInput" placeholder="Buscar programas, simuladores..." aria-label="Buscar recursos">
+        </label>
+        <div class="filters" role="group" aria-label="Filtrar recursos">
+          <button class="filter-button active" data-filter="todos">Todos</button>
+          <button class="filter-button" data-filter="simuladores">Simulador</button>
+          <button class="filter-button" data-filter="ofimatica">Ofimática</button>
+          <button class="filter-button" data-filter="bases-datos">Bases de datos</button>
+          <button class="filter-button" data-filter="desarrollo">Desarrollo</button>       
+        </div>
+      </div>
+
+      <div class="resource-grid" id="resourceGrid">
+        <!-- Para añadir un recurso, duplica una tarjeta y cambia sus datos.
+             Sustituye href="#" por el enlace que quieras utilizar.
+             target="_blank" abre el enlace en otra pestaña. -->
+
+        <article class="resource-card" data-category="simuladores" data-search="simulador ensamblaje pc hardware computadora componentes">
+          <div class="card-visual visual-pc"><span class="visual-icon">▣</span><span class="visual-label">HARDWARE</span></div>
+          <div class="card-body">
+            <span class="category-tag">Simuladores</span>
+            <h3>Simulador de ensamblaje de PC</h3>
+            <p>Explora los componentes de un computador y aprende cómo se relacionan durante el proceso de ensamblaje.</p>
+            <div class="card-actions"><a class="resource-link" href="https://knowertec.github.io/SimuladorEnsamble/" target="_blank" rel="noopener noreferrer">Visitar recurso <span>↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="resource-card" data-category="ofimatica" data-search="microsoft office word excel powerpoint ofimatica">
+          <div class="card-visual visual-office"><span class="visual-icon">▦</span><span class="visual-label">PRODUCTIVIDAD</span></div>
+          <div class="card-body">
+            <span class="category-tag">Ofimática</span>
+            <h3>Microsoft Office</h3>
+            <p>Accede a información y recursos sobre Word, Excel, PowerPoint y otras herramientas de productividad.</p>
+            <div class="card-actions"><a class="resource-link" href="https://knowertec.github.io/Office-s/" target="_blank" rel="noopener noreferrer">Visitar recurso <span>↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="resource-card" data-category="bases-datos" data-search="mysql workbench base datos modelado consultas sql">
+          <div class="card-visual visual-mysql"><span class="visual-icon">◉</span><span class="visual-label">DATABASE</span></div>
+          <div class="card-body">
+            <span class="category-tag">Bases de datos</span>
+            <h3>MySQL Workbench</h3>
+            <p>Conoce esta herramienta para diseñar modelos, administrar conexiones y trabajar con bases de datos MySQL.</p>
+            <div class="card-actions"><a class="resource-link" href="https://knowertec.github.io/MYSQL/" target="_blank" rel="noopener noreferrer">Visitar recurso <span>↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="resource-card" data-category="desarrollo" data-search="visual studio code vscode editor codigo programacion">
+          <div class="card-visual visual-code"><span class="visual-icon">&lt;/&gt;</span><span class="visual-label">CODE</span></div>
+          <div class="card-body">
+            <span class="category-tag">Desarrollo</span>
+            <h3>Visual Studio Code</h3>
+            <p>Un editor de código para trabajar con proyectos web, programación y diferentes lenguajes.</p>
+            <div class="card-actions"><a class="resource-link" href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer">Visitar recurso <span>↗</span></a></div>
+          </div>
+        </article>
+
+      <p class="empty-state" id="emptyState" hidden>No encontramos recursos que coincidan con tu búsqueda.</p>
+    </section>
+  </main>
+</body>
+<script src="../JavaScript/Descargas.js"></script>
+</html>
